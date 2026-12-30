@@ -57,9 +57,9 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "@huggingface/tokenizers": "0.2.0",
+    "@huggingface/tokenizers": "0.3.0",
     "@opendecider/client": "file:../typescript",
-    "onnxruntime-web": "1.30.0"
+    "onnxruntime-web": "1.31.1"
   },
   "publishConfig": {
     "access": "public"
